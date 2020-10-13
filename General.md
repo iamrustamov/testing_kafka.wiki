@@ -1,5 +1,3 @@
-Welcome to the testing_kafka wiki!
-
 Полезные ссылки:
 
 1) https://towardsdatascience.com/kafka-docker-python-408baf0e1088
